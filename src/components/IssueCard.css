@@ -1,0 +1,90 @@
+.issue-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.issue-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--blue-200);
+  box-shadow: var(--shadow-md);
+}
+
+.issue-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  background: var(--blue-100);
+}
+
+.issue-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.issue-card-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 100%;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.issue-card-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  box-shadow: var(--shadow-sm);
+  border-radius: 999px;
+  background: var(--white);
+}
+
+.issue-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 20px 20px;
+}
+
+.issue-card-category {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--green-600);
+}
+
+.issue-card-body h3 {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.issue-card-place {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.issue-card-place svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.issue-card-date {
+  margin-top: 2px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}

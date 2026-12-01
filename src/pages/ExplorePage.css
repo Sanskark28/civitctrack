@@ -1,0 +1,141 @@
+.explore-head {
+  padding: 56px 0 40px;
+  background:
+    radial-gradient(700px 300px at 85% -20%, var(--blue-100), transparent 70%),
+    linear-gradient(180deg, var(--white), var(--blue-50));
+}
+
+.explore-head h1 {
+  font-size: clamp(1.9rem, 4vw, 2.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.explore-head p {
+  margin-top: 8px;
+  max-width: 560px;
+  color: var(--text-muted);
+}
+
+.explore-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.explore-search {
+  position: relative;
+  flex: 1 1 280px;
+}
+
+.explore-search svg {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: var(--text-muted);
+  pointer-events: none;
+}
+
+.explore-search input,
+.explore-select {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--text);
+  background: var(--white);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.explore-search input {
+  padding-left: 42px;
+}
+
+.explore-select {
+  flex: 0 1 200px;
+  width: auto;
+}
+
+.explore-search input:focus,
+.explore-select:focus {
+  outline: none;
+  border-color: var(--green-500);
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.15);
+}
+
+.explore-results {
+  padding: 40px 0 96px;
+  min-height: 50vh;
+  background: var(--blue-50);
+}
+
+.explore-status {
+  margin-bottom: 20px;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+.explore-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.explore-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+.explore-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 440px;
+  margin: 24px auto;
+  padding: 40px 24px;
+  text-align: center;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  color: var(--navy-700);
+}
+
+.explore-message h2 {
+  font-size: 1.25rem;
+}
+
+.explore-message p {
+  color: var(--text-muted);
+}
+
+.explore-message .btn {
+  margin-top: 8px;
+}
+
+.explore-error {
+  color: #991b1b;
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+@media (max-width: 960px) {
+  .explore-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .explore-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .explore-select {
+    flex: 1 1 100%;
+  }
+}

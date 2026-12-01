@@ -1,0 +1,65 @@
+.why {
+  background: var(--white);
+}
+
+.why-inner {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.why-intro .section-subtitle {
+  max-width: 460px;
+}
+
+.why-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.why-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  padding: 24px;
+  background: var(--blue-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.why-card:hover {
+  transform: translateX(6px);
+  background: var(--white);
+  box-shadow: var(--shadow-md);
+}
+
+.why-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: var(--green-100);
+  color: var(--green-600);
+}
+
+.why-card h3 {
+  margin-bottom: 6px;
+  font-size: 1.15rem;
+}
+
+.why-card p {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+@media (max-width: 960px) {
+  .why-inner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}

@@ -1,0 +1,44 @@
+.cta-section {
+  padding: 0 0 96px;
+  background: var(--white);
+}
+
+.cta-box {
+  padding: 64px 32px;
+  text-align: center;
+  color: var(--white);
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(500px 240px at 90% 0%, rgba(22, 163, 74, 0.35), transparent 70%),
+    linear-gradient(135deg, var(--navy-900), var(--navy-700));
+  box-shadow: var(--shadow-lg);
+}
+
+.cta-box h2 {
+  max-width: 640px;
+  margin: 0 auto 14px;
+  color: var(--white);
+  font-size: clamp(1.7rem, 3.4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.cta-box p {
+  max-width: 520px;
+  margin: 0 auto 30px;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 540px) {
+  .cta-section {
+    padding-bottom: 64px;
+  }
+
+  .cta-box {
+    padding: 44px 20px;
+  }
+
+  .cta-box .btn {
+    width: 100%;
+  }
+}

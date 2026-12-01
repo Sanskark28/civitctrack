@@ -1,0 +1,144 @@
+.dash {
+  padding: 56px 0 96px;
+  min-height: 60vh;
+  background: var(--blue-50);
+}
+
+.dash-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+.dash-header h1 {
+  font-size: clamp(1.7rem, 3.4vw, 2.3rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.dash-header p {
+  margin-top: 6px;
+  color: var(--text-muted);
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.6fr;
+  align-items: start;
+  gap: 24px;
+}
+
+.dash-card {
+  padding: 28px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.dash-card h2 {
+  margin-bottom: 16px;
+  font-size: 1.15rem;
+}
+
+.dash-card > ul:not(.dash-issues) {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-card > ul:not(.dash-issues) li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text-muted);
+  word-break: break-all;
+}
+
+.dash-card > ul:not(.dash-issues) li svg {
+  flex-shrink: 0;
+  color: var(--green-600);
+}
+
+.dash-muted {
+  color: var(--text-muted);
+}
+
+.dash-error {
+  color: #991b1b;
+}
+
+.dash-issues {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dash-issue {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  background: var(--blue-50);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+}
+
+.dash-issue-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.dash-issue-main strong {
+  color: var(--navy-900);
+}
+
+.dash-issue-meta,
+.dash-issue-place {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.dash-issue-place {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.status-badge {
+  flex-shrink: 0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-submitted { background: var(--blue-100); color: var(--navy-700); }
+.status-under_review { background: #fef3c7; color: #92400e; }
+.status-in_progress { background: #dbeafe; color: #1e40af; }
+.status-resolved { background: var(--green-100); color: #166534; }
+.status-rejected { background: #fee2e2; color: #991b1b; }
+
+@media (max-width: 800px) {
+  .dash-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .dash-issue {
+    flex-direction: column;
+  }
+}
+
+.dash-issue-main a:hover strong {
+  color: var(--green-600);
+  text-decoration: underline;
+}

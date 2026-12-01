@@ -1,0 +1,50 @@
+.placeholder {
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - var(--nav-height) - 380px);
+  padding: 96px 0;
+  background: linear-gradient(180deg, var(--white), var(--blue-50));
+}
+
+.placeholder-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 560px;
+  text-align: center;
+  gap: 16px;
+}
+
+.placeholder-icon {
+  display: grid;
+  place-items: center;
+  width: 68px;
+  height: 68px;
+  border-radius: 20px;
+  background: var(--green-100);
+  color: var(--green-600);
+}
+
+.placeholder h1 {
+  font-size: clamp(1.8rem, 4vw, 2.4rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.placeholder p {
+  color: var(--text-muted);
+}
+
+.placeholder-phase {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: var(--white);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy-700);
+}
+
+.placeholder .btn {
+  margin-top: 8px;
+}
