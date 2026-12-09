@@ -2,6 +2,8 @@ import { Link } from 'react-router-dom';
 import { MapPin, Mail } from 'lucide-react';
 import './Footer.css';
 
+const CONTACT_EMAIL = 'your-email@gmail.com'; // <- put your real email here
+
 function Footer() {
   const year = new Date().getFullYear();
 
@@ -44,8 +46,8 @@ function Footer() {
             <h4>Contact</h4>
             <ul>
               <li>
-                <a href="mailto:hello@civictrack.example">
-                  <Mail size={16} /> hello@civictrack.example
+                <a href={`mailto:${CONTACT_EMAIL}`}>
+                  <Mail size={16} /> {CONTACT_EMAIL}
                 </a>
               </li>
             </ul>
@@ -53,8 +55,7 @@ function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {year} CivicTrack. A college project.</p>
-          <p>Statistics shown on this page are sample data.</p>
+          <p>© {year} CivicTrack.</p>
         </div>
       </div>
     </footer>
